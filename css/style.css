@@ -1086,6 +1086,7 @@ html[data-theme="light"] .project-media::after {
 
 .form-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .form-note { font-size: .8rem; color: var(--text-dim); margin-top: 14px; }
+.form-intro { font-size: .9rem; color: var(--text-muted); margin: 0 0 20px; }
 .form-status {
 	margin-top: 14px;
 	padding: 11px 14px;
