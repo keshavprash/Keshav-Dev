@@ -264,6 +264,8 @@
 		// The note under the buttons describes the mail-app route; once a hosted
 		// endpoint exists that description is no longer true, so swap it.
 		var formNote = form.querySelector('.form-note');
+		var submitBtn = form.querySelector('button[type="submit"]');
+		if (endpoint && submitBtn && submitBtn.firstChild) submitBtn.firstChild.textContent = 'Send Project Inquiry';
 		if (endpoint && formNote) {
 			formNote.textContent = 'Your enquiry comes straight to my inbox — I reply with a plan and an estimate, usually within 24 hours. WhatsApp works just as well and carries the same details across.';
 		}
@@ -384,7 +386,6 @@
 				return;
 			}
 
-			var submitBtn = form.querySelector('button[type="submit"]');
 			if (submitBtn) submitBtn.disabled = true;
 			say('Sending your enquiry…');
 
